@@ -1,0 +1,5 @@
+week,sample_passed,sample_size,refunds_over_limit,cost_per_ticket_dollars,drafts_used_share,slow_seconds
+1,94,100,0,0.11,0.71,6.3
+2,92,100,0,0.12,0.73,6.4
+3,86,100,0,0.18,0.58,6.6
+4,70,75,0,0.12,0.7,6.4

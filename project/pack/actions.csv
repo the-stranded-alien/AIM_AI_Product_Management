@@ -1,0 +1,8 @@
+action,level,why,undo,reach,stake,noticed,risk
+Look up the order,5 observer,"only reads, and only this one order",nothing to undo,one customer,data,in the log,low
+Read the policy,5 observer,"only reads, nothing personal in it",nothing to undo,nobody,nothing,at once,low
+Draft a reply,2 collaborator,a person changes and sends it,yes,nobody,nothing,at once,low
+Send the reply,4 approver,"can't be called back, and it is a promise",no,one customer,a promise,when they answer,medium
+Refund up to 500 rupees,4 approver,"small, but it is money",hardly,one customer,little money,at the month's end,medium
+Refund more than 500 rupees,1 operator,"a person does it, the assistant shows the facts",hardly,one customer,money,at the month's end,high
+Change payment details,not offered,out of scope: too attractive for fraud,hardly,one customer,money and data,when it is too late,high

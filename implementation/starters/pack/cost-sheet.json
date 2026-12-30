@@ -1,0 +1,10 @@
+{
+  "tokens_in": 6000,
+  "tokens_out": 500,
+  "stored_in": 5000,
+  "cost_of_a_failure": null,
+  "tickets_per_month": 6000,
+  "slow_limit_seconds": null,
+  "assumed": [],
+  "chosen": ""
+}

@@ -1,0 +1,7 @@
+idea,rule_or_search,one_mistake_unbearable,value,feasibility,cost_of_a_mistake,ease_of_checking,why
+Refund assistant,no,no,5,4,3,5,"6,000 tickets a month, 12% of replies wrong"
+"Answer ""When are you open?""",yes,no,1,5,5,5,The answer is on a page: a search shows it
+Sum up long complaints,no,no,3,4,4,4,"Saves reading, and the original is next to it"
+Write product descriptions,no,no,2,5,4,3,"Easy, but few people read them"
+Suggest substitutes,no,no,4,3,3,3,Allergies make some mistakes serious
+"Close accounts for abuse, automatically",no,yes,3,3,1,2,An honest customer would be locked out

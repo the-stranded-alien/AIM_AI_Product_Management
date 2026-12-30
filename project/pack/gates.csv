@@ -1,0 +1,6 @@
+stage,who_sees_it,gate,window,owner
+1. Shadow,nobody: drafts are written and thrown away,"27 of 30 cases and 90 of 100 drafts pass, no zero rule broken",2 weeks,Product manager
+2. Inside,ten support people,"90 of 100 pass, at least 60% of drafts are used, no zero rule broken",2 weeks,Head of support
+3. 5% of tickets,"customers, a person sends","90 of 100 pass, median at most 5 minutes, no zero rule broken",2 weeks,Product manager
+4. 25% of tickets,"customers, a person sends","90 of 100 pass each week, median at most 5 minutes, no zero rule broken",4 weeks,Product manager
+5. Everyone,all tickets,"the weekly sample stays at 90 or more, no zero rule broken",every week,Head of support

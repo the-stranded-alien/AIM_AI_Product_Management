@@ -1,0 +1,10 @@
+{
+  "tokens_in": 6000,
+  "tokens_out": 500,
+  "stored_in": 5000,
+  "cost_of_a_failure": 1.0,
+  "tickets_per_month": 6000,
+  "slow_limit_seconds": 8,
+  "assumed": ["tokens_in", "tokens_out", "cost_of_a_failure"],
+  "chosen": "medium"
+}

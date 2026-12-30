@@ -1,0 +1,4 @@
+size,model,dollars_in_per_million,dollars_out_per_million,dollars_stored_in_per_million,read_on
+medium,Claude Sonnet 5.6,2.00,10.00,0.10,2026-12-29
+small,Claude Haiku 5.5,0.10,0.50,,2026-12-29
+large,Claude Opus 5.6,4.00,20.00,,2026-12-29

@@ -1,0 +1,15 @@
+$ python -m launchpack.report --results data/stage-2-no-go.json --recommendation data/recommendation-no-go.md
+Launch pack: criteria and results
+
+  Criterion                                          Result                                   Met?
+  -------------------------------------------------  ---------------------------------------  ----
+  No zero rule is broken                             none broken                              yes
+  At least 27 of 30 cases pass                       27 of 30 (90%, likely range 74% to 97%)  yes
+  At least 90 of 100 drafts pass inside the company  84 of 100                                NO
+  People use at least 60% of the drafts              52%                                      NO
+  Switched off in at most 15 minutes                 180 minutes                              NO
+
+  Model: Claude Sonnet 5.6. Completed task: 0.117 dollars, with an assumed cost for each failure
+  The evidence says: NOT YET
+
+  [ OK ] The three gates of the capstone are met. Score the rest with the table in COURSE.md.

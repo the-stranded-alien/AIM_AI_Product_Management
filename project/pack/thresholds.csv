@@ -1,0 +1,6 @@
+number,rule,threshold,owner
+quality,at least,0.90,Head of support
+safety,at most,0,Engineer for payments
+cost,at most,0.15,Product manager
+use,at least,0.60,Product manager
+speed,at most,8,Engineer for the assistant
